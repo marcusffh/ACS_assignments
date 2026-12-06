@@ -363,6 +363,342 @@ public class BookStoreTest {
 				&& booksInStorePreTest.size() == booksInStorePostTest.size());
 	}
 
+
+	/**
+	 * Mandatory test 1 : tests that conflicting writes to S are atomic,  as described in the assignment description
+	 */
+
+	@Test
+	public void MandatoryTest1() throws Exception {
+
+		final int NUM_OPERATIONS_STOCK = 1000;
+
+		//Increase initial stock from 5 to 1000
+		Set<BookCopy> copiesToAdd = new HashSet<BookCopy>();
+		copiesToAdd.add(new BookCopy(TEST_ISBN, NUM_OPERATIONS_STOCK - NUM_COPIES));
+		storeManager.addCopies(copiesToAdd);
+
+		//set of which books to buy
+		final Set<BookCopy> booksToBuy = new HashSet<BookCopy>();
+		booksToBuy.add(new BookCopy(TEST_ISBN, 1));
+
+		//set of which books to add
+		final Set<BookCopy> copiesToAddSet = new HashSet<BookCopy>();
+		copiesToAddSet.add(new BookCopy(TEST_ISBN, 1));
+
+		//Client 1 repeatedly buys one book
+		Thread client1 = new Thread(new Runnable() {
+			public void run() {
+				try {
+					for (int i = 0; i < NUM_OPERATIONS_STOCK; i++) {
+						client.buyBooks(booksToBuy);
+					}
+				} catch (BookStoreException e) {
+					throw new RuntimeException(e);
+				}
+			}
+		});
+
+		// Client 2 repeatedly adds one book
+		Thread client2 = new Thread(new Runnable() {
+			public void run() {
+				try {
+					for (int i = 0; i < NUM_OPERATIONS_STOCK; i++) {
+						storeManager.addCopies(copiesToAddSet);
+					}
+				} catch (BookStoreException e) {
+					throw new RuntimeException(e);
+				}
+			}
+		});
+
+		// Start both clients and wait for completion.
+		client1.start();
+		client2.start();
+
+		// Wait for clients to finish
+		client1.join();
+		client2.join();
+
+		// verify that the number of copies is the same as the initial stock
+		List<StockBook> books = storeManager.getBooks();
+		assertEquals(NUM_OPERATIONS_STOCK, books.get(0).getNumCopies());
+	}
+
+
+	/**
+	 * Mandatory test 2: checks consistency of snapshots, as described in the assignment description
+	 */
+	@Test
+	public void MandatoryTest2() throws Exception {
+
+		// Number of operations performed by each client
+		final int NUM_OPERATIONS = 1000;
+		final int NUM_READS = 2000;
+
+		//Add books
+		addBooks(TEST_ISBN + 1, 10);
+		addBooks(TEST_ISBN + 2, 10);
+		addBooks(TEST_ISBN + 3, 10);
+
+		// set containing all three books
+		final Set<BookCopy> books = new HashSet<BookCopy>();
+		books.add(new BookCopy(TEST_ISBN + 1, 1));
+		books.add(new BookCopy(TEST_ISBN + 2, 1));
+		books.add(new BookCopy(TEST_ISBN + 3, 1));
+
+		// boolean signifying whether an inconsistent snapshot was observed
+		final boolean[] inconsistentSnapshot = {false}; // set to false initially
+
+		// Client 1: buys and replenishes all three books.
+		Thread client1 = new Thread(new Runnable() {
+			public void run() {
+				try {
+					for (int i = 0; i < NUM_OPERATIONS; i++) {
+						client.buyBooks(books); // buy
+						storeManager.addCopies(books); // replenish
+					}
+				} catch (BookStoreException e) {
+					throw new RuntimeException(e);
+				}
+			}
+		});
+
+
+		// Client 2 continuously gets inventory snapshots of the three books
+		Thread client2 = new Thread(new Runnable() {
+			public void run() {
+				try {
+					for (int i = 0; i < NUM_READS; i++) {
+
+						List<StockBook> snapshot = storeManager.getBooks();
+
+						int copies1 = -1;
+						int copies2 = -1;
+						int copies3 = -1;
+
+						// Find the quantities of the three books.
+						for (StockBook book : snapshot) {
+							if (book.getISBN() == TEST_ISBN + 1)
+								copies1 = book.getNumCopies();
+
+							if (book.getISBN() == TEST_ISBN + 2)
+								copies2 = book.getNumCopies();
+
+							if (book.getISBN() == TEST_ISBN + 3)
+								copies3 = book.getNumCopies();
+						}
+
+						// Check whether the snapshot is consistent.
+						if (!((copies1 == 9 && copies2 == 9 && copies3 == 9) 	||	 (copies1 == 10 && copies2 == 10 && copies3 == 10))) { // there should either be 9 of each book, or 10 of each book
+							inconsistentSnapshot[0] = true;
+							break;
+						}
+					}
+				} catch (BookStoreException e) {
+					throw new RuntimeException(e);
+				}
+			}
+		});
+
+		// start threads
+		client2.start();
+		client1.start();
+
+		// wait for threads to finish
+		client1.join();
+		client2.join();
+
+		// Check that no inconsistent snapshot was observed.
+		assertFalse("An inconsistent snapshot was observed",
+				inconsistentSnapshot[0]);
+	}
+
+	/**
+	 * Mandatory test 3: partial overlap in purchase order. All or nothing semantics
+	 */
+	@Test
+	public void MandatoryTest3() throws Exception {
+
+		// Add three books, each with one copy.
+		addBooks(TEST_ISBN + 1, 1);
+		addBooks(TEST_ISBN + 2, 1);
+		addBooks(TEST_ISBN + 3, 1);
+
+		//Client 1 wants books A and B.
+		final Set<BookCopy> client1Books = new HashSet<BookCopy>();
+		client1Books.add(new BookCopy(TEST_ISBN + 1, 1));
+		client1Books.add(new BookCopy(TEST_ISBN + 2, 1));
+
+		//Client 2 wants books B and C.
+		final Set<BookCopy> client2Books = new HashSet<BookCopy>();
+		client2Books.add(new BookCopy(TEST_ISBN + 2, 1));
+		client2Books.add(new BookCopy(TEST_ISBN + 3, 1));
+
+		// Record whether each purchase succeeds.
+		final boolean[] client1Succeeded = {false};
+		final boolean[] client2Succeeded = {false};
+
+		//Client 1 attempts to buy A and B.
+		Thread client1 = new Thread(new Runnable() {
+			public void run() {
+				try {
+					client.buyBooks(client1Books);
+					client1Succeeded[0] = true;
+				} catch (BookStoreException e) {
+					// Expected if Client 2 buys book B first.
+				}
+			}
+		});
+
+		//Client 2 attempts to buy B and C.
+		Thread client2 = new Thread(new Runnable() {
+			public void run() {
+				try {
+					client.buyBooks(client2Books);
+					client2Succeeded[0] = true;
+				} catch (BookStoreException e) {
+					// Expected if Client 1 buys book B first.
+				}
+			}
+		});
+
+		// start thread
+		client1.start();
+		client2.start();
+
+		// end test
+		client1.join();
+		client2.join();
+
+		// Get inventory
+		List<StockBook> books = storeManager.getBooks();
+
+		//Find the final quantities of A, B and C.
+		int copiesA = -1;
+		int copiesB = -1;
+		int copiesC = -1;
+
+		for (StockBook book : books) {
+			if (book.getISBN() == TEST_ISBN + 1)
+				copiesA = book.getNumCopies();
+
+			if (book.getISBN() == TEST_ISBN + 2)
+				copiesB = book.getNumCopies();
+
+			if (book.getISBN() == TEST_ISBN + 3)
+				copiesC = book.getNumCopies();
+		}
+
+		// which client succeeded
+		assertEquals(true, client1Succeeded[0] != client2Succeeded[0]);
+
+		// NEW: The final inventory must match the successful purchase.
+		boolean client1Outcome =
+				client1Succeeded[0] && copiesA == 0 && copiesB == 0 && copiesC == 1;
+
+		boolean client2Outcome =
+				client2Succeeded[0] && copiesA == 1 && copiesB == 0 && copiesC == 0;
+
+		assertEquals(true, client1Outcome || client2Outcome);
+	}
+
+
+	/**
+	 * Mandatory test 4: Multiple readers, should not interfer with each other and should get consistent results
+	 */
+
+	/**
+	 * Tests multiple concurrent readers accessing the same book.
+	 */
+	@Test
+	public void MandatoryTest4() throws Exception {
+
+		// Number of reads performed by each client.
+		final int NUM_READS = 1000;
+
+		// Boolean signifying if a read is incorrect
+		final boolean[] incorrectQuantity = {false}; // false means that all reads have been successful
+
+		// Reader 1 repeatedly reads the inventory.
+		Thread reader1 = new Thread(new Runnable() {
+			public void run() {
+				try {
+					for (int i = 0; i < NUM_READS; i++) {
+						List<StockBook> books = storeManager.getBooks();
+
+						for (StockBook book : books) {
+							if (book.getISBN() == TEST_ISBN
+									&& book.getNumCopies() != NUM_COPIES) {
+								incorrectQuantity[0] = true;
+							}
+						}
+					}
+				} catch (BookStoreException e) {
+					throw new RuntimeException(e);
+				}
+			}
+		});
+
+		// and again for reader 2
+		Thread reader2 = new Thread(new Runnable() {
+			public void run() {
+				try {
+					for (int i = 0; i < NUM_READS; i++) {
+						List<StockBook> books = storeManager.getBooks();
+
+						for (StockBook book : books) {
+							if (book.getISBN() == TEST_ISBN
+									&& book.getNumCopies() != NUM_COPIES) {
+								incorrectQuantity[0] = true;
+							}
+						}
+					}
+				} catch (BookStoreException e) {
+					throw new RuntimeException(e);
+				}
+			}
+		});
+
+		// and again for reader 3
+		Thread reader3 = new Thread(new Runnable() {
+			public void run() {
+				try {
+					for (int i = 0; i < NUM_READS; i++) {
+						List<StockBook> books = storeManager.getBooks();
+
+						for (StockBook book : books) {
+							if (book.getISBN() == TEST_ISBN
+									&& book.getNumCopies() != NUM_COPIES) {
+								incorrectQuantity[0] = true;
+							}
+						}
+					}
+				} catch (BookStoreException e) {
+					throw new RuntimeException(e);
+				}
+			}
+		});
+
+		// start threads
+		reader1.start();
+		reader2.start();
+		reader3.start();
+
+		//end threads
+		reader1.join();
+		reader2.join();
+		reader3.join();
+
+		// check if we read the expected number of reads
+		assertFalse("An incorrect book quantity was observed",
+				incorrectQuantity[0]);
+	}
+
+
+
+
+
 	/**
 	 * Tear down after class.
 	 *

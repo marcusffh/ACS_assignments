@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="2c0b2011-feb6-4750-b219-9a148a14015a" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../../.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../../.idea/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../.idea/libraries/lib.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../.idea/libraries/lib.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../.idea/libraries/lib2.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../.idea/libraries/lib2.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../ACS_assignments.iml" beforeDir="false" afterPath="$PROJECT_DIR$/../../ACS_assignments.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/acertainbookstore-assignment1.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/acertainbookstore-assignment1.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/ant.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/ant.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/lib.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/libraries/lib.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/lib2.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/libraries/lib2.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/acertainbookstore-assignment1.iml" beforeDir="false" afterPath="$PROJECT_DIR$/acertainbookstore-assignment1.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/acertainbookstore-assignment1/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/acertainbookstore-assignment1/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/acertainbookstore-assignment1/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/acertainbookstore-assignment1/.idea/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/acertainbookstore-assignment1/.idea/ant.xml" beforeDir="false" afterPath="$PROJECT_DIR$/acertainbookstore-assignment1/.idea/ant.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/acertainbookstore-assignment1/.idea/codeStyles/Project.xml" beforeDir="false" afterPath="$PROJECT_DIR$/acertainbookstore-assignment1/.idea/codeStyles/Project.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/acertainbookstore-assignment1/.idea/codeStyles/codeStyleConfig.xml" beforeDir="false" afterPath="$PROJECT_DIR$/acertainbookstore-assignment1/.idea/codeStyles/codeStyleConfig.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/acertainbookstore-assignment1/.idea/libraries/lib.xml" beforeDir="false" afterPath="$PROJECT_DIR$/acertainbookstore-assignment1/.idea/libraries/lib.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/acertainbookstore-assignment1/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/acertainbookstore-assignment1/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/acertainbookstore-assignment1/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/acertainbookstore-assignment1/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/acertainbookstore-assignment1/.vscode/launch.json" beforeDir="false" afterPath="$PROJECT_DIR$/acertainbookstore-assignment1/.vscode/launch.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/acertainbookstore-assignment1/.vscode/settings.json" beforeDir="false" afterPath="$PROJECT_DIR$/acertainbookstore-assignment1/.vscode/settings.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/acertainbookstore-assignment1/LICENSE" beforeDir="false" afterPath="$PROJECT_DIR$/acertainbookstore-assignment1/LICENSE" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/acertainbookstore-assignment1/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/acertainbookstore-assignment1/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/acertainbookstore-assignment1/build.xml" beforeDir="false" afterPath="$PROJECT_DIR$/acertainbookstore-assignment1/build.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/business/Book.java" beforeDir="false" afterPath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/business/Book.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/business/BookCopy.java" beforeDir="false" afterPath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/business/BookCopy.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/business/BookEditorPick.java" beforeDir="false" afterPath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/business/BookEditorPick.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/business/BookRating.java" beforeDir="false" afterPath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/business/BookRating.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/business/BookStoreBook.java" beforeDir="false" afterPath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/business/BookStoreBook.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/business/CertainBookStore.java" beforeDir="false" afterPath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/business/CertainBookStore.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/business/ImmutableBook.java" beforeDir="false" afterPath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/business/ImmutableBook.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/business/ImmutableStockBook.java" beforeDir="false" afterPath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/business/ImmutableStockBook.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/business/StockBook.java" beforeDir="false" afterPath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/business/StockBook.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/client/BookStoreClientConstants.java" beforeDir="false" afterPath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/client/BookStoreClientConstants.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/client/BookStoreHTTPProxy.java" beforeDir="false" afterPath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/client/BookStoreHTTPProxy.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/client/StockManagerHTTPProxy.java" beforeDir="false" afterPath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/client/StockManagerHTTPProxy.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/client/tests/BookStoreTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/client/tests/BookStoreTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/client/tests/StockManagerTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/client/tests/StockManagerTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/interfaces/BookStore.java" beforeDir="false" afterPath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/interfaces/BookStore.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/interfaces/BookStoreSerializer.java" beforeDir="false" afterPath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/interfaces/BookStoreSerializer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/interfaces/StockManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/interfaces/StockManager.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/server/BookStoreHTTPMessageHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/server/BookStoreHTTPMessageHandler.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/server/BookStoreHTTPServer.java" beforeDir="false" afterPath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/server/BookStoreHTTPServer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/server/BookStoreHTTPServerUtility.java" beforeDir="false" afterPath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/server/BookStoreHTTPServerUtility.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/utils/BookStoreConstants.java" beforeDir="false" afterPath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/utils/BookStoreConstants.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/utils/BookStoreException.java" beforeDir="false" afterPath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/utils/BookStoreException.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/utils/BookStoreKryoSerializer.java" beforeDir="false" afterPath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/utils/BookStoreKryoSerializer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/utils/BookStoreMessageTag.java" beforeDir="false" afterPath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/utils/BookStoreMessageTag.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/utils/BookStoreRequest.java" beforeDir="false" afterPath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/utils/BookStoreRequest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/utils/BookStoreResponse.java" beforeDir="false" afterPath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/utils/BookStoreResponse.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/utils/BookStoreUtility.java" beforeDir="false" afterPath="$PROJECT_DIR$/acertainbookstore-assignment1/src/com/acertainbookstore/utils/BookStoreUtility.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0" />
+      <entry key="S60" value="1.0" />
+      <entry key="M2" value="1.0" />
+      <entry key="M5" value="1.0" />
+      <entry key="M10" value="1.0" />
+      <entry key="M15" value="1.0" />
+      <entry key="M30" value="1.0" />
+      <entry key="H1" value="1.0" />
+      <entry key="H2" value="1.0" />
+      <entry key="H4" value="1.0" />
+      <entry key="D1" value="1.0" />
+      <entry key="W1" value="1.0" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.005640348420009751" />
+      <entry key="MS500" value="0.3550268396358568" />
+      <entry key="S2" value="0.7719075639524613" />
+      <entry key="S5" value="0.9016253600934487" />
+      <entry key="S10" value="0.9495395516214418" />
+      <entry key="S30" value="0.982888724838989" />
+      <entry key="S60" value="0.9914074464310771" />
+      <entry key="M2" value="0.9956944543538832" />
+      <entry key="M5" value="0.9982755520922549" />
+      <entry key="M10" value="0.9991374040102067" />
+      <entry key="M15" value="0.999424853300444" />
+      <entry key="M30" value="0.999712385289111" />
+      <entry key="H1" value="0.9998561823027905" />
+      <entry key="H2" value="0.9999280885657681" />
+      <entry key="H4" value="0.999964043636454" />
+      <entry key="D1" value="0.9999940071829584" />
+      <entry key="W1" value="0.9999991438810809" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MVTBSmdxDY5IX4GlV5rmxiVXAd" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "JUnit.All in acertainbookstore-assignment1.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/marcu/Desktop/ACS_assignments/Assignment_1/acertainbookstore-assignment1",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="All in acertainbookstore-assignment1" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="acertainbookstore-assignment1" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="TEST_OBJECT" value="package" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.All in acertainbookstore-assignment1" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.200" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="2c0b2011-feb6-4750-b219-9a148a14015a" name="Changes" comment="" />
+      <created>1795434600098</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795434600098</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

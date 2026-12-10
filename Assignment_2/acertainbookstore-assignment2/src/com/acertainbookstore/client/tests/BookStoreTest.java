@@ -607,10 +607,6 @@ public class BookStoreTest {
 	/**
 	 * Mandatory test 4: Multiple readers, should not interfer with each other and should get consistent results
 	 */
-
-	/**
-	 * Tests multiple concurrent readers accessing the same book.
-	 */
 	@Test
 	public void MandatoryTest4() throws Exception {
 

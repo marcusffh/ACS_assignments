@@ -44,8 +44,10 @@
       <change beforePath="$PROJECT_DIR$/../../Assignment_1/acertainbookstore-assignment1/acertainbookstore-assignment1/src/com/acertainbookstore/utils/BookStoreRequest.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Assignment_1/acertainbookstore-assignment1/acertainbookstore-assignment1/src/com/acertainbookstore/utils/BookStoreRequest.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../../Assignment_1/acertainbookstore-assignment1/acertainbookstore-assignment1/src/com/acertainbookstore/utils/BookStoreResponse.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Assignment_1/acertainbookstore-assignment1/acertainbookstore-assignment1/src/com/acertainbookstore/utils/BookStoreResponse.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../../Assignment_1/acertainbookstore-assignment1/acertainbookstore-assignment1/src/com/acertainbookstore/utils/BookStoreUtility.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Assignment_1/acertainbookstore-assignment1/acertainbookstore-assignment1/src/com/acertainbookstore/utils/BookStoreUtility.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Assignment_2.zip" beforeDir="false" afterPath="$PROJECT_DIR$/../../Assignment_2.zip" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.classpath" beforeDir="false" afterPath="$PROJECT_DIR$/.classpath" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/libraries/lib.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/libraries/lib.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
@@ -55,7 +57,7 @@
       <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/acertainbookstore.iml" beforeDir="false" afterPath="$PROJECT_DIR$/acertainbookstore.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/build.xml" beforeDir="false" afterPath="$PROJECT_DIR$/build.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/classes/production/acertainbookstore-assignment2/acertainbookstore-assignment2.iml" beforeDir="false" afterPath="$PROJECT_DIR$/classes/production/acertainbookstore-assignment2/acertainbookstore-assignment2.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/classes/production/acertainbookstore-assignment2/acertainbookstore-assignment2.iml" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/src/acertainbookstore-assignment2.iml" beforeDir="false" afterPath="$PROJECT_DIR$/src/acertainbookstore-assignment2.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/com/acertainbookstore/business/Book.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/acertainbookstore/business/Book.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/com/acertainbookstore/business/BookCopy.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/com/acertainbookstore/business/BookCopy.java" afterDir="false" />
@@ -103,26 +105,26 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "JUnit.All in acertainbookstore.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "main",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/marcu/Desktop/ACS_assignments/Assignment_2/acertainbookstore-assignment2",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "Libraries",
-    "project.structure.proportion": "0.0",
-    "project.structure.side.proportion": "0.2"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;JUnit.All in acertainbookstore.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/marcu/Desktop/ACS_assignments/Assignment_2/acertainbookstore-assignment2&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Libraries&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager">
     <configuration name="All in acertainbookstore" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
       <module name="acertainbookstore" />
